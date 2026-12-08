@@ -12,7 +12,7 @@ export default function Home() {
 
       <section className="pointer-events-none relative z-20 mx-auto max-w-2xl text-center">
         <h1 className="text-5xl font-bold tracking-tight text-white sm:text-7xl">
-          Tarub
+          Latrell
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-white/95 sm:text-xl">
           Frontend AI engineering intern building things for the web.
